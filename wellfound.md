@@ -62,7 +62,7 @@ _Sharing more details about yourself will help you stand out more._
 ## Describe what you are looking for in your next job (300 chars)
 *Startups tell us this is one of the first things they look at in a profile.*
 
-Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles. Interested in augmenting humans in compliance, fintech, healthcare.
+Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles in regulated environments (fintech, DoD, healthcare).
 
 # What environment do you work better in?
 - Clear role and set of responsibilities. Consistent feedback from management.
