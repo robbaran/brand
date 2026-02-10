@@ -10,6 +10,55 @@ Operations
 ## Your bio (160 chars)
 MIT engineer → Wall Street trader → 3x founder (fintech, DoD, compliance). Operations & product leader who untangles chaos into scalable systems.
 
+## Coherence AI Description (500 chars)
+Built and led data analytics consultancy delivering ROI optimization for enterprise clients in e-commerce, SaaS, and finance.
+- Owned product roadmap for team of engineers, data scientists, and designers supporting 10+ clients
+- Saved fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
+- Designed data infrastructure that increased marketing attribution coverage from <40% to 95%
+- Provided hands-on technical advisory to client leadership on data architecture, driving $500K+ in infrastructure investment
+## Colvin Run Description (500 chars)
+Co-founded and scaled government analytics consultancy from $0 to $3M ARR, owning product, operations, and delivery for Department of Defense contracts.
+- Led 3-5 concurrent projects with delivery to senior government stakeholders
+Built data pipelines saving client 20 hours/week in reporting and aggregation
+- Led proof-of-concept development for complex defense initiatives, securing key contract expansions
+- Managed cross-functional teams (engineers, data scientists, executives, external partners) using agile methodologies
+## FX Sterling Description (500 chars)
+Co-founded proprietary algorithmic foreign exchange trading firm that achieved consistent positive returns over 8 years with zero daily risk in the world's largest zero-sum market.
+- Conducted deep data analysis fusing economic, price, and transaction data to uncover $50K+ monthly opportunities
+- Hired and managed team of 2 PhD researchers building custom trading models and tools
+- Self-taught Python, SQL, Perl, and machine learning for competitive edge
+## Deutsche Bank Description (500 chars)
+Designed and automated analytics infrastructure for Asset-Backed Securities trading desk during the 2008 financial crisis, pricing complex securities.
+- Self-taught VBA to automate repetitive processes, reducing manual bond analysis from hours to minutes
+- Provided pricing analysis and technical expertise to traders, sales teams, and external clients
+- Maintained 100% accuracy in daily P&L calculations and mark-to-market positions in high-stakes environment
+
+## Your Skills
+Python
+Machine Learning
+Data Analysis
+SQL
+Product Management
+Artificial Intelligence
+Business Operations
+Regulatory Compliance
+Operations Management
+Project Management
+Financial Analysis
+Agile
+AWS
+Business Strategy
+
+## Achievements
+_Sharing more details about yourself will help you stand out more._
+
+💵 Saved a fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
+🛡️ Built government analytics consultancy from $0 → $3M ARR, owning product/ops/delivery for DoD contracts
+💰 Built algorithmic FX trading firm that delivered 8 years of daily profit with zero overnight risk in the world's largest zero-sum market
+📈  Designed data infrastructure that increased client marketing attribution coverage from <40% to 95%
+🇯🇵 Taught myself Japanese — now read Murakami (村上春樹) in the original
+
+# Culture
 ## Describe what you are looking for in your next job (300 chars)
 *Startups tell us this is one of the first things they look at in a profile.*
 
@@ -43,38 +92,10 @@ Operations/product leadership at early-stage companies where complexity needs un
 # Which markets are you MOST interested in working in?
 - Analytics / Data
 - Healthcare
-- HR / Recruiting
+- Enterprise Software
   
 
 
-# Coherence AI Description (500 chars)
-Built and led data analytics consultancy delivering ROI optimization for enterprise clients in e-commerce, SaaS, and finance.
-- Owned product roadmap for team of engineers, data scientists, and designers supporting 10+ clients
-- Saved fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
-- Designed data infrastructure that increased marketing attribution coverage from <40% to 95%
-- Provided hands-on technical advisory to client leadership on data architecture, driving $500K+ in infrastructure investment
-# Colvin Run Description (500 chars)
-Co-founded and scaled government analytics consultancy from $0 to $3M ARR, owning product, operations, and delivery for Department of Defense contracts.
-- Led 3-5 concurrent projects with delivery to senior government stakeholders
-Built data pipelines saving client 20 hours/week in reporting and aggregation
-- Led proof-of-concept development for complex defense initiatives, securing key contract expansions
-- Managed cross-functional teams (engineers, data scientists, executives, external partners) using agile methodologies
-# FX Sterling Description (500 chars)
-Co-founded proprietary algorithmic foreign exchange trading firm that achieved consistent positive returns over 8 years with zero daily risk in the world's largest zero-sum market.
-- Conducted deep data analysis fusing economic, price, and transaction data to uncover $50K+ monthly opportunities
-- Hired and managed team of 2 PhD researchers building custom trading models and tools
-- Self-taught Python, SQL, Perl, and machine learning for competitive edge
-# Deutsche Bank Description (500 chars)
-Designed and automated analytics infrastructure for Asset-Backed Securities trading desk during the 2008 financial crisis, pricing complex securities.
-- Self-taught VBA to automate repetitive processes, reducing manual bond analysis from hours to minutes
-- Provided pricing analysis and technical expertise to traders, sales teams, and external clients
-- Maintained 100% accuracy in daily P&L calculations and mark-to-market positions in high-stakes environment
 
-# Achievements
-_Sharing more details about yourself will help you stand out more._
 
-💵 Saved a fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
-🛡️ Built government analytics consultancy from $0 → $3M ARR, owning product/ops/delivery for DoD contracts
-💰 Built algorithmic FX trading firm that delivered 8 years of daily profit with zero overnight risk in the world's largest zero-sum market
-📈  Designed data infrastructure that increased client marketing attribution coverage from <40% to 95%
-🇯🇵 Taught myself Japanese — now read Murakami in the original (村上春樹).
+
