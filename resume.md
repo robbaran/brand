@@ -1,5 +1,5 @@
 # Rob Baranowski                           
-MIT-trained serial founder with 15+ years of experience architecting data-driven systems that compound operational leverage. Built and scaled analytics and AI ventures from zero to multimillion-dollar revenue by automating complex workflows and driving measurable ROI. 
+MIT-trained serial founder with 15+ years of experience architecting systems that compound operational leverage. Built and scaled analytics and AI ventures from zero to multimillion-dollar revenue by automating complex workflows and driving measurable ROI. 
 # EXPERIENCE
 ## Founding Head of Product
 Coherence AI | Data solutions for enterprise                                                   
@@ -37,4 +37,5 @@ Massachusetts Institute of Technology | GPA: 4.7/5.0
 Sep 2002 - Jun 2006
 Bachelor of Science in Mechanical Engineering with signals and systems concentration
 # SKILLS
-Business Strategy, Data Engineering, Data Science, Python, R, SQL, Agile Methodologies, ETL,  Roadmap Development, Reproducible Research, Data Visualization, Rapid Prototyping, AWS, Databricks, Snowflake, P&L Ownership, Customer Discovery, dbt, Linux
+Business Strategy, Operations, P&L Ownership, Customer Discovery, Data Engineering, 
+Data Science, Machine Learning, Agile, Roadmap Development, Reproducible Research, Data Visualization, Rapid Prototyping, AWS, Databricks, Snowflake, ETL, Python, R, SQL, Linux
