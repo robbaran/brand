@@ -26,7 +26,7 @@ Over 8 years, we maintained consistent positive returns with zero overnight risk
 
 _Mar 2018 – Jan 2022_
 
-I shifted from trading my own analytics to selling it—this time to DoD and government agencies.  
+I co-founded Colvin Run, selling advanced analytics to DoD and government clients, growing from 0 to 7 figures in 3 years. 
 
 We started at zero: no contracts, no reputation, no product. Early on, we were a team of two—with me taking on the scoping, building, and delivering of contracts solo. As we grew, I learned Agile on the job and ran sprints with a dev team that eventually reached 5+ engineers, alongside 3 executive colleagues.  
 
@@ -40,13 +40,7 @@ We grew to 7 figures in annual revenue, with me running 3+ concurrent contracts.
 
 _Feb 2022 – Present_
 
-I moved from government work to enterprise clients—faster sales cycles, different constraints, same core challenge: helping companies move effectively in their own data.  
-
-I lead product for a tech-enabled analytics consultancy serving B2B SaaS, finance, and e-commerce clients. That means owning the roadmap, running an agile team of engineers, data scientists, and designers, and staying hands-on enough to move from conversation to working prototype in hours instead of weeks.  
-
-A few examples of what "finding the real problem" looks like:  
-- A financial client had compliance errors bleeding toward $15M in potential regulatory penalties. The stated problem was "fix the errors." The actual problem was a tangled data pipeline no one fully understood. I mapped it, identified the failure points, and designed a system that dropped error rates from 15% to 0.5%.  
-- An e-tailer wanted "better analytics." We dug in and determined what they actually needed: customer LTV prediction by geography to drive inventory and marketing allocation. We built a working model quickly—then discovered the real sale required bundling it with full marketing agency services we weren't positioned to offer. We moved on. Fast hypothesis, fast pivot.
+I lead product for this tech-enabled analytics consultancy serving B2B SaaS, finance, and e-commerce clients. That means owning the roadmap, running an agile team of engineers, data scientists, and designers, and staying hands-on enough to move from conversation to working prototype in hours instead of weeks.
 
 # NOTES
 

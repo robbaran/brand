@@ -8,6 +8,8 @@
     - makle a branch where the density is upped to a diamond-level hardness: punchy with the absolute fewest characters possible
     - ask : "can the core message here be delivered in an even smaller package?"
     - tight, tight, tight
+## story version
+each experience has one exemplary brief tale, getting nice and personal by being narrative
 
 
 
