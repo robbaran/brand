@@ -5,7 +5,6 @@ Strategy → Traction
 I help early-stage teams find the problems worth solving and turn complexity into shipped products, clear decisions, and real momentum. I own product strategy end-to-end — from messy ideas to working systems that deliver.
 # Experience
 ## Deutsche Bank | Trading Analyst
-
 _Jul 2006 – Sep 2008_
 
 I joined the Asset-Backed Securities desk right as the subprime mortgage market was about to detonate—ground zero for the Financial Crisis.
@@ -14,10 +13,7 @@ The desk ran on mountains of manual Excel work: categorizing bonds, reconciling 
 
 I was one of the lucky few being offered more money to stay amidst 2008's widespread layoffs— I left voluntarily to build my own company.
 
----
-
 ## FX Sterling | Co-Founder, Head of Analytics
-
 _Sep 2008 – Jul 2017_
 
 I co-founded an algorithmic trading firm in the foreign exchange market—arguably the most competitive zero-sum game on earth.
@@ -25,8 +21,6 @@ I co-founded an algorithmic trading firm in the foreign exchange market—arguab
 My job was to find edge: devise trading strategies, test them rigorously against historical data, and build the monitoring systems to catch when reality drifted from the model. I kept expanding the toolkit as the field evolved—Perl, Python, SQL, machine learning—whatever gave us better signal.
 
 Over 8 years, we maintained consistent positive returns with zero overnight risk. I also hired and managed a small research team of PhDs, learning how to translate my own intuitions into processes others could execute and improve.
-
----
 
 ## Colvin Run Networks | Co-Founder, CPO/CTO
 
@@ -42,8 +36,6 @@ The pattern that kept working: clients came with vague mandates and messy data. 
 
 We grew to 7 figures in annual revenue, with me running 3+ concurrent contracts. I led proof-of-concept development for complex defense initiatives—including an R&D prototype for bomber maintenance AI/ML that positioned the company for SBIR Phase III expansion.
 
----
-
 ## Coherence AI | Founding Head of Product
 
 _Feb 2022 – Present_
@@ -55,8 +47,6 @@ I lead product for a tech-enabled analytics consultancy serving B2B SaaS, financ
 A few examples of what "finding the real problem" looks like:  
 - A financial client had compliance errors bleeding toward $15M in potential regulatory penalties. The stated problem was "fix the errors." The actual problem was a tangled data pipeline no one fully understood. I mapped it, identified the failure points, and designed a system that dropped error rates from 15% to 0.5%.  
 - An e-tailer wanted "better analytics." We dug in and determined what they actually needed: customer LTV prediction by geography to drive inventory and marketing allocation. We built a working model quickly—then discovered the real sale required bundling it with full marketing agency services we weren't positioned to offer. We moved on. Fast hypothesis, fast pivot.
-
-
 
 # NOTES
 
