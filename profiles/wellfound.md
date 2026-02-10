@@ -5,7 +5,6 @@ Founder
 
 ## Open to the following Roles
 Product
-Operations
 
 ## Your bio (160 chars)
 MIT engineer → Wall Street trader → 3x founder (fintech, DoD, compliance). Operations & product leader who untangles chaos into scalable systems.
@@ -64,11 +63,11 @@ _Sharing more details about yourself will help you stand out more._
 
 Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles in regulated environments (fintech, DoD, healthcare).
 
-# What environment do you work better in?
+## What environment do you work better in?
 - Clear role and set of responsibilities. Consistent feedback from management.
 - **Employees wear a lot of hats. Assignments often require employees to "figure it out" on their own.**
 
-# What's most important to you in your next job? (Max 2)
+## What's most important to you in your next job? (Max 2)
 - Having a say in what I work on and how I work
 - Opportunities to progress within the company
 - Team members I can learn from
@@ -79,23 +78,44 @@ Operations/product leadership at early-stage companies where complexity needs un
 - Challenging problems to work on
 - A diverse team
   
-# How important is it that your next job has a flexible remote work policy?
+## How important is it that your next job has a flexible remote work policy?
 - Very important
 - **Important**
 - Not important
 
-# How important is it that you work in a quiet office?
+## How important is it that you work in a quiet office?
 - Very important
 - Important
 - **Not important**
 
-# Which markets are you MOST interested in working in?
+## Which markets are you MOST interested in working in?
 - Analytics / Data
 - Healthcare
 - Enterprise Software
   
+# Q&A
+## What words of wisdom do you live by?
+https://robbaranowski.substack.com/p/principles
+## What's the most useful business-related book you've ever read?
+7 Powers by Hamilton Helmer
+## What's your favorite non-business book?
+The Brothers Karamazov
+## If money were not an issue, what would you be doing right now?
+Building wobbijobbi.com to contribute to improving our medical system
+## What words of advice would you give your younger self?
+Slow is smooth and smooth is fast
+## What's something you wish you had done years earlier?
+Married my wife
+## What's the most creative thing you've ever done?
 
+## Which founders or startups do you most admire?
 
+## What's the best way for people to get in touch with you?
 
+## What's your super power?
 
+## What aspects of your work are you most passionate about?
 
+## What was the most impactful class you took in school?
+
+## What's an obstacle you've overcome?
