@@ -17,3 +17,5 @@ each experience has one exemplary brief tale, getting nice and personal by being
 I can have this repo BE my public profile. It can include my thoughts being refined over time.
 As I aggregate the commits (which contain admitting which things didnt work and what better strategies I developed), it can BECOME the high-signal of my abilitiy to think , grow, accelerate. And it will be hard to fake, just liike publishing writing over many years, etc. Because that's what it is.
 
+# tagline
+3x Founder | Putting advanced data analytics to strategic use

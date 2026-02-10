@@ -1,4 +1,17 @@
 # Profile
+## Describe what you are looking for in your next job (300 chars)
+*Startups tell us this is one of the first things they look at in a profile.*
+
+Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles in regulated environments (fintech, DoD, healthcare).
+
+## Achievements
+_Sharing more details about yourself will help you stand out more._
+
+💵 Saved a fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
+🛡️ Built government analytics contractor from $0 → $3M ARR, owning product/ops/delivery for DoD contracts
+💰 Built algorithmic FX trading firm that delivered 8 years of daily profit with zero overnight risk in the world's largest zero-sum market
+📈  Designed data infrastructure that increased client marketing attribution coverage from <40% to 95%
+🇯🇵 Taught myself Japanese — now read Murakami (村上春樹) in the original
 
 ## Primary Role
 Founder
@@ -48,20 +61,10 @@ Agile
 AWS
 Business Strategy
 
-## Achievements
-_Sharing more details about yourself will help you stand out more._
 
-💵 Saved a fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
-🛡️ Built government analytics consultancy from $0 → $3M ARR, owning product/ops/delivery for DoD contracts
-💰 Built algorithmic FX trading firm that delivered 8 years of daily profit with zero overnight risk in the world's largest zero-sum market
-📈  Designed data infrastructure that increased client marketing attribution coverage from <40% to 95%
-🇯🇵 Taught myself Japanese — now read Murakami (村上春樹) in the original
 
 # Culture
-## Describe what you are looking for in your next job (300 chars)
-*Startups tell us this is one of the first things they look at in a profile.*
 
-Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles in regulated environments (fintech, DoD, healthcare).
 
 ## What environment do you work better in?
 - Clear role and set of responsibilities. Consistent feedback from management.
