@@ -1,4 +1,16 @@
-# Describe what you are looking for in your next job (300 chars)
+# Profile
+
+## Primary Role
+Founder
+
+## Open to the following Roles
+Product
+Operations
+
+## Your bio (160 chars)
+MIT engineer → Wall Street trader → 3x founder (fintech, DoD, compliance). Operations & product leader who untangles chaos into scalable systems.
+
+## Describe what you are looking for in your next job (300 chars)
 *Startups tell us this is one of the first things they look at in a profile.*
 
 Operations/product leadership at early-stage companies where complexity needs untangling. I diagnose what's broken, redesign processes for leverage, and build systems that scale. I thrive in high-ambiguity, "figure it out" roles. Interested in augmenting humans in compliance, fintech, healthcare.
@@ -33,8 +45,7 @@ Operations/product leadership at early-stage companies where complexity needs un
 - Healthcare
 - HR / Recruiting
   
-# Your bio (limit 160 chars)
-MIT engineer → Wall Street trader → 3x founder in trading, DoD, fintech. Untangling chaos as hands-on product & operations leader.
+
 
 # Coherence AI Description (500 chars)
 Built and led data analytics consultancy delivering ROI optimization for enterprise clients in e-commerce, SaaS, and finance.
@@ -58,3 +69,12 @@ Designed and automated analytics infrastructure for Asset-Backed Securities trad
 - Self-taught VBA to automate repetitive processes, reducing manual bond analysis from hours to minutes
 - Provided pricing analysis and technical expertise to traders, sales teams, and external clients
 - Maintained 100% accuracy in daily P&L calculations and mark-to-market positions in high-stakes environment
+
+# Achievements
+_Sharing more details about yourself will help you stand out more._
+
+💵 Saved a fintech brokerage $15M in potential lost revenue by diagnosing and fixing broken regulatory compliance data pipelines
+🛡️ Built government analytics consultancy from $0 → $3M ARR, owning product/ops/delivery for DoD contracts
+💰 Built algorithmic FX trading firm that delivered 8 years of daily profit with zero overnight risk in the world's largest zero-sum market
+📈  Designed data infrastructure that increased client marketing attribution coverage from <40% to 95%
+🇯🇵 Taught myself Japanese — now read Murakami in the original (村上春樹).
